@@ -17,6 +17,6 @@ writeable volume by default.
 scp -O target/armv7-unknown-linux-gnueabihf/release/orcaclock root@<PM3_IP_ADDRESS>:/init/
 ```
 
-Then on the PM3, you can run `chmod +x /init/orcaclock` to allow execution and `./init/orcaclock` to run it.
+Then on the PM3, you can run `chmod +x /init/orcaclock` to allow execution and `/init/orcaclock` to start the clock.
 
 I'll add some way to make it auto-run on startup later.
