@@ -1,0 +1,26 @@
+import { VerticalBox, HorizontalBox } from "std-widgets.slint";
+import { Arrival } from "arrival.slint";
+
+struct ArrivalData {
+    route_id: string,
+    route_label: string,
+    arrival_time: string,
+}
+
+export component ArrivalBoard inherits Rectangle {
+    in property <[ArrivalData]> arrivals : [
+        { route_id: "1", route_label: "Federal Way Downtown", arrival_time: "1 min" },
+        { route_id: "2", route_label: "Downtown Redmond", arrival_time: "1 min" },
+    ];
+
+
+    VerticalBox {
+        alignment: start;
+        spacing: 0;
+
+        for arrival[i] in root.arrivals: Arrival {
+            route_label: arrival.route_label;
+            arrival_time: arrival.arrival_time;
+        }
+    }
+}

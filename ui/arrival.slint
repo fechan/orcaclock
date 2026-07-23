@@ -1,0 +1,22 @@
+import { HorizontalBox } from "std-widgets.slint";
+export component Arrival {
+    in property <string> route_label;
+    in property <string> arrival_time;
+
+    HorizontalBox {
+        alignment: space-between;
+        padding: 0;
+
+        Text {
+            font-size: 20px;
+            font-weight: 600;
+            text: route_label;
+        }
+        Text {
+            font-size: 20px;
+            font-weight: 600;
+            text: arrival_time;
+        }
+    }
+
+}
